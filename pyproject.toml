@@ -1,0 +1,23 @@
+[project]
+name = "tab-video-to-pdf"
+version = "0.1.0.dev0"
+description = "Turn the TAB sheet music in YouTube guitar-cover videos into PDF scores (work in progress)"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+classifiers = ["Development Status :: 3 - Alpha", "Private :: Do Not Upload"]
+authors = [
+    { name = "yeongjae.nam", email = "yeongjae.nam@ye0ngjae.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "onnxruntime>=1.32.0",
+    "opencv-python>=5.1.0.95",
+    "rapidocr>=3.10.0",
+    "reportlab>=5.1.0",
+    "tqdm>=4.70.1",
+    "yt-dlp[default,deno]>=2026.10.26",
+]
+
+[tool.uv]
+package = false
